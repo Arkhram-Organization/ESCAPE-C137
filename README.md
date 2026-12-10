@@ -1,12 +1,4 @@
-<h1 align="center">꩜ESCAPE-C137꩜</h1>
-
-<p align="center"><strong>Escape room narrativo fan-made inspirado en Rick y Morty.</strong><br>Nueve salas, puzles y minijuegos construidos con ASP.NET Core MVC, C# y JavaScript.</p>
-
-<p align="center"><a href="https://arkhram-organization.github.io/ESCAPE-C137/">Conocer el proyecto</a> · <a href="https://github.com/SebaCalvino">Seguir a SebaCalvino</a></p>
-
-> La experiencia completa requiere ejecutar el servidor ASP.NET Core. El enlace anterior presenta el proyecto; el código está en este repositorio.
-
----
+<h1 align="center">꩜ESCAPE-C137꩜
 
 <p align="center"> 
   <code>[REPOSITORIO CORROMPIDO]</code><br>
